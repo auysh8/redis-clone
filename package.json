@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node api.js && bun run app/main.ts",
-    "start": "node api.js && bun run app/main.ts",
-    "start:node": "node api.js && tsx app/main.ts"
+    "dev": "node init && bun run app/main.ts",
+    "start": "node init && bun run app/main.ts",
+    "start:node": "node init && tsx app/main.ts"
   },
   "devDependencies": {
     "@types/bun": "^1.4.2",
